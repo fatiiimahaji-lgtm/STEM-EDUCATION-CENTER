@@ -10,9 +10,8 @@ STEM Education Center waa website waxbarasho oo loogu talagalay inuu ka caawiyo 
 * Qaybta Programs
 * Gallery-ga mashaariicda ardayda
 * Foomka Apply
-* Naqshad website oo la jaanqaadi karta qalabyo kala duwan
 
-## Teknoolojiyada la isticmaalay
+....Teknoolojiyada aa isticmaalay...
 
 * HTML
 * CSS
